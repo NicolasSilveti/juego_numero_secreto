@@ -1,0 +1,57 @@
+## Juego del Número Secreto
+
+Una aplicación web simple donde el jugador debe adivinar un número secreto generado aleatoriamente. Permite ingresar intentos, validar respuestas, elegir entre tres niveles de dificultad y jugar de manera interactiva.
+
+## 📝 Descripción
+
+Este proyecto permite:
+
+Ingresar un número en un campo de texto.
+
+Verificar si el número ingresado es correcto, mayor o menor que el número secreto.
+
+Usar el botón Intentar o presionar Enter para enviar el número.
+
+Elegir entre tres modos de dificultad: fácil, medio y difícil.
+
+Mostrar un mensaje de acierto con animación cuando se adivina el número.
+
+Generar un efecto de confeti al acertar.
+
+Reiniciar el juego para jugar de nuevo.
+
+## 💻 Tecnologías utilizadas
+
+HTML5: Estructura de la página.
+
+CSS3: Estilos, animaciones y diseño visual.
+
+JavaScript: Lógica del juego, validaciones y manejo de eventos.
+
+## 🚀 Cómo usar
+
+Abrir index.html en cualquier navegador web moderno.
+
+Elegir un modo de dificultad (fácil, medio o difícil).
+
+Escribir un número en el campo de entrada.
+
+Hacer clic en Intentar o presionar Enter para validar el número.
+
+Recibirás feedback indicando si el número es mayor, menor o correcto.
+
+Al acertar, se mostrará un mensaje especial y caerá confeti.
+
+Para reiniciar, refrescar la página o usar el botón de reinicio si está implementado.
+
+## 🎨 Estructura del proyecto
+├── index.html      
+├── style.css       
+├── app.js           
+└── img/             
+       
+
+## 👨‍💻 Autor Nicolas Silveti
+
+GitHub: (https://github.com/NicolasSilveti)
+
